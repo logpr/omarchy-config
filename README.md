@@ -1,3 +1,5 @@
+<a href="https://weond.com"><img align="right" src="https://weond.com/brand/badge/runs-on-weond-dark.svg" alt="Runs on Weond"></a>
+
 # Omarchy Config
 
 A curated Omarchy / Hyprland desktop configuration with a transactional
